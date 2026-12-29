@@ -1,0 +1,46 @@
+{
+  "tokenizer": "gpt2",
+  "vocab_size": 50257,
+  "eot_token": 50256,
+  "header_format": "genre: {genre} | era: {era} | topic: {topic} | title: {title} | keywords: {keywords}\n\n  (fields can be missing)",
+  "genres": [
+    "country",
+    "pop",
+    "rb",
+    "rock"
+  ],
+  "topics": [
+    "death and war",
+    "desire and dance",
+    "faith",
+    "life",
+    "love",
+    "nature",
+    "small town",
+    "storytelling"
+  ],
+  "eras": [
+    "unknown",
+    "1960s",
+    "1970s",
+    "1980s",
+    "1990s",
+    "2000s",
+    "2010s",
+    "2020s"
+  ],
+  "train_songs": 312754,
+  "val_songs": 6853,
+  "train_tokens": 107370143,
+  "val_tokens": 2415440,
+  "variants": 2,
+  "header_dropout": true,
+  "drop_era": 0.25,
+  "drop_topic": 0.2,
+  "title_keyword_levels": [
+    0.45,
+    0.2,
+    0.15,
+    0.2
+  ]
+}

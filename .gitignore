@@ -1,0 +1,24 @@
+# data, models and private files
+ml/*.bin
+ml/*.npy
+ml/*.parquet
+ml/*.csv
+*.pt
+backend/core/
+*.db
+prose_dropped.txt
+.env*
+
+# generated
+node_modules/
+.next/
+__pycache__/
+*.bak
+.venv/
+
+*.tmp
+*.log
+*.zip
+*.pkl
+*.jsonl
+.vercel/
